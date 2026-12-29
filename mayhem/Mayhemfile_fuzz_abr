@@ -1,0 +1,9 @@
+project: savantenvs/Patchy
+target: fuzz_abr
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_abr/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_abr
+    libfuzzer: true
+    timeout: 30

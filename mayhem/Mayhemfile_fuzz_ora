@@ -1,0 +1,9 @@
+project: savantenvs/Patchy
+target: fuzz_ora
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_ora/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_ora
+    libfuzzer: true
+    timeout: 30

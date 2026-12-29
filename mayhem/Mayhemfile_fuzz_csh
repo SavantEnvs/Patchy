@@ -1,0 +1,9 @@
+project: savantenvs/Patchy
+target: fuzz_csh
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_csh/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_csh
+    libfuzzer: true
+    timeout: 30
